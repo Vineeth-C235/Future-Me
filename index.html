@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="FutureMe – Smart Career Guidance and Planning Platform for Students. Discover suitable careers early by analyzing your interests and accessing step-by-step career roadmaps.">
+    <title>FutureMe – Smart Career Guidance</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-rocket"></i> Future<span class="text-primary">Me</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#problems">Why Us</a></li>
+                <li><a href="#roadmap">Roadmap</a></li>
+                <li><a href="#quiz" class="btn btn-outline nav-btn">Career Quiz</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero section" id="home">
+        <div class="container hero-container grid-2">
+            <div class="hero-content reveal">
+                <div class="badge">🔥 Start Your Journey Early</div>
+                <h1 class="headline">Discover Your Future Career Before It's <span class="text-secondary">Too
+                        Late</span></h1>
+                <p class="subtext">
+                    FutureMe helps students identify the right career path, learn required skills, and prepare for
+                    internships, hackathons, and future opportunities. Don't wait until graduation to figure it out.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#quiz" class="btn btn-primary btn-glow">Start Career Assessment</a>
+                    <a href="#roadmap" class="btn btn-secondary">Explore Career Paths</a>
+                </div>
+            </div>
+            <div class="hero-visual reveal-right">
+                <div class="card-stack">
+                    <div class="glass-card stack-card-1">
+                        <i class="fa-solid fa-code icon-large text-primary"></i>
+                        <h3>Web Developer</h3>
+                        <p>Frontend & Backend</p>
+                    </div>
+                    <div class="glass-card stack-card-2">
+                        <i class="fa-solid fa-brain icon-large text-secondary"></i>
+                        <h3>Data Scientist</h3>
+                        <p>AI & Analytics</p>
+                    </div>
+                    <div class="glass-card stack-card-3">
+                        <i class="fa-solid fa-shield-halved icon-large text-primary"></i>
+                        <h3>Cybersecurity</h3>
+                        <p>Ethical Hacking</p>
+                    </div>
+                </div>
+                <div class="blob-bg"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Education & Career Selection Section -->
+    <section class="education-stage section" id="education-stage">
+        <div class="container">
+            <div id="step-1-education" class="fade-in">
+                <div class="section-header reveal">
+                    <h2>Choose Your Present Education</h2>
+                    <p>Select your current stage to start building your personalized career roadmap.</p>
+                </div>
+
+                <div class="grid-4 card-grid mt-4">
+                    <div class="feature-card stage-card hover-lift reveal" data-stage="10th">
+                        <div class="card-icon"><i class="fa-solid fa-school"></i></div>
+                        <h3>10th Class</h3>
+                        <p>High School</p>
+                    </div>
+                    <div class="feature-card stage-card hover-lift reveal" data-stage="inter"
+                        style="transition-delay: 0.1s;">
+                        <div class="card-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <h3>Intermediate</h3>
+                        <p>11th - 12th Grade</p>
+                    </div>
+                    <div class="feature-card stage-card hover-lift reveal" data-stage="diploma"
+                        style="transition-delay: 0.2s;">
+                        <div class="card-icon"><i class="fa-solid fa-certificate"></i></div>
+                        <h3>Diploma</h3>
+                        <p>Polytechnic</p>
+                    </div>
+                    <div class="feature-card stage-card hover-lift reveal" data-stage="degree"
+                        style="transition-delay: 0.3s;">
+                        <div class="card-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                        <h3>Degree</h3>
+                        <p>Undergraduate (B.Tech / B.Sc)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="step-2-career" class="hidden fade-in">
+                <div class="section-header">
+                    <h2>Select Your Dream Career</h2>
+                    <p>What do you want to become? <span id="selected-edu-label"
+                            class="text-primary font-weight-bold"></span></p>
+                    <button class="btn btn-outline nav-btn mt-3" id="back-to-edu"><i class="fa-solid fa-arrow-left"></i>
+                        Change Education</button>
+                </div>
+
+                <div class="grid-3 card-grid mt-4">
+                    <div class="feature-card career-card hover-lift" data-career="software">
+                        <div class="card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Software Engineer</h3>
+                        <p>Build applications and systems.</p>
+                    </div>
+                    <div class="feature-card career-card hover-lift" data-career="data">
+                        <div class="card-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                        <h3>Data Scientist</h3>
+                        <p>Analyze data and build AI models.</p>
+                    </div>
+                    <div class="feature-card career-card hover-lift" data-career="doctor">
+                        <div class="card-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                        <h3>Doctor</h3>
+                        <p>Medical professional & healthcare.</p>
+                    </div>
+                    <div class="feature-card career-card hover-lift" data-career="ias">
+                        <div class="card-icon"><i class="fa-solid fa-building-columns"></i></div>
+                        <h3>IAS Officer</h3>
+                        <p>Civil services and administration.</p>
+                    </div>
+                    <div class="feature-card career-card hover-lift" data-career="entrepreneur">
+                        <div class="card-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                        <h3>Entrepreneur</h3>
+                        <p>Start your own business.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="step-3-roadmap" class="hidden fade-in">
+                <div class="roadmap-header mb-4">
+                    <div>
+                        <h2 id="final-roadmap-title" class="text-primary mb-2">Your Career Roadmap</h2>
+                        <p>Follow these steps from <span id="roadmap-edu-label" class="font-weight-bold"></span> to
+                            <span id="roadmap-career-label" class="font-weight-bold"></span>.</p>
+                    </div>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <button class="btn btn-outline nav-btn" id="back-to-career"><i
+                                class="fa-solid fa-arrow-left"></i> Change Career</button>
+                        <button class="btn btn-primary" id="save-roadmap-btn"><i class="fa-solid fa-bookmark"></i> Save
+                            Plan</button>
+                        <button class="btn btn-secondary" id="download-roadmap-btn"><i class="fa-solid fa-download"></i>
+                            Download PDF</button>
+                    </div>
+                </div>
+
+                <div class="progress-info mb-4">
+                    <div class="progress-bar" style="margin-bottom: 0.5rem;">
+                        <div class="progress-fill" id="roadmap-progress" style="width: 0%;"></div>
+                    </div>
+                    <p class="text-right m-0" style="text-align: right; margin-top: 0;"><span
+                            id="completed-steps-text">0</span>% Completed</p>
+                </div>
+
+                <div class="detailed-timeline" id="dynamic-timeline">
+                    <!-- Steps injected by JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problems section bg-light" id="problems">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>The Struggles Students Face</h2>
+                <p>Navigating through education without a map leads to missed potential.</p>
+            </div>
+            <div class="grid-4 card-grid">
+                <div class="feature-card reveal">
+                    <div class="card-icon"><i class="fa-solid fa-circle-question"></i></div>
+                    <h3>Career Confusion</h3>
+                    <p>Students often feel confused about what to do after 10th or Intermediate.</p>
+                </div>
+                <div class="feature-card reveal" style="transition-delay: 0.1s;">
+                    <div class="card-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h3>Skill Uncertainty</h3>
+                    <p>Many students do not know which skills or programming languages to learn.</p>
+                </div>
+                <div class="feature-card reveal" style="transition-delay: 0.2s;">
+                    <div class="card-icon"><i class="fa-solid fa-eye-slash"></i></div>
+                    <h3>Missed Opportunities</h3>
+                    <p>Students are unaware of internships, hackathons, and coding competitions.</p>
+                </div>
+                <div class="feature-card reveal" style="transition-delay: 0.3s;">
+                    <div class="card-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <h3>No Career Roadmap</h3>
+                    <p>There is no clear structured plan from education to professional career.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution section" id="solution">
+        <div class="container">
+            <div class="highlight-banner reveal">
+                <div class="highlight-content">
+                    <h2>Your Personal <span class="text-secondary">Career GPS</span></h2>
+                    <p>FutureMe acts like a guidance system, taking you from education to skill development,
+                        internships, and professional career success. We provide the map; you drive the journey.</p>
+                </div>
+                <div class="highlight-illustration">
+                    <div class="pulse-ring"></div>
+                    <i class="fa-solid fa-location-arrow fa-3x"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Interest Quiz -->
+    <section class="quiz section bg-light" id="quiz">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Career Interest Assessment</h2>
+                <p>Answer a few questions to find your suggested path.</p>
+            </div>
+            <div class="quiz-container reveal">
+                <div id="quiz-screen">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="quiz-progress"></div>
+                    </div>
+                    <h3 id="quiz-question" class="question-text">Which subject do you enjoy the most?</h3>
+                    <div class="options-grid" id="quiz-options">
+                        <!-- Options injected by JS -->
+                    </div>
+                </div>
+                <div id="quiz-result" class="hidden">
+                    <div class="result-card">
+                        <i class="fa-solid fa-trophy fa-3x text-secondary mb-3"></i>
+                        <h3>Your Recommended Path:</h3>
+                        <h2 id="result-title" class="text-primary mt-2">Loading...</h2>
+                        <p id="result-desc" class="mt-4">Based on your interests, we recommend focusing on this area.
+                        </p>
+                        <button class="btn btn-primary mt-4" id="retake-btn">Retake Quiz</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Roadmap -->
+    <section class="roadmap section" id="roadmap">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>The Golden Roadmap</h2>
+                <p>A step-by-step guide designed for your success at every stage.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content hover-lift">
+                        <h3>After 10th</h3>
+                        <ul class="timeline-steps">
+                            <li><i class="fa-solid fa-check text-secondary"></i> Choose suitable academic stream</li>
+                            <li><i class="fa-solid fa-check text-secondary"></i> Explore early interests (art, science,
+                                tech)</li>
+                            <li><i class="fa-solid fa-check text-secondary"></i> Learn basic digital skills</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content hover-lift">
+                        <h3>After Intermediate</h3>
+                        <ul class="timeline-steps">
+                            <li><i class="fa-solid fa-check text-secondary"></i> Select degree program (B.Tech, B.Sc,
+                                etc.)</li>
+                            <li><i class="fa-solid fa-check text-secondary"></i> Start specific skill development</li>
+                            <li><i class="fa-solid fa-check text-secondary"></i> Build beginner projects</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content hover-lift">
+                        <h3>Undergraduate (College)</h3>
+                        <ul class="timeline-steps">
+                            <li><i class="fa-solid fa-check text-secondary"></i> Master programming languages</li>
+                            <li><i class="fa-solid fa-check text-secondary"></i> Participate in hackathons & open source
+                            </li>
+                            <li><i class="fa-solid fa-check text-secondary"></i> Apply for internships early</li>
+                            <li><i class="fa-solid fa-check text-secondary"></i> Prepare for placements or GATE/Higher
+                                studies</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programming Skills -->
+    <section class="skills section bg-light" id="skills">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>In-Demand Programming Skills</h2>
+                <p>Tech paths mapped to the exact tools you need to learn.</p>
+            </div>
+            <div class="grid-3">
+                <div class="tech-card hover-lift reveal">
+                    <div class="tech-header">
+                        <i class="fa-solid fa-laptop-code text-primary fa-2x"></i>
+                        <h3>Web Development</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">React/Vue (Later)</span>
+                    </div>
+                </div>
+                <div class="tech-card hover-lift reveal" style="transition-delay: 0.1s;">
+                    <div class="tech-header">
+                        <i class="fa-solid fa-chart-pie text-secondary fa-2x"></i>
+                        <h3>Data Science</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">Pandas</span>
+                    </div>
+                </div>
+                <div class="tech-card hover-lift reveal" style="transition-delay: 0.2s;">
+                    <div class="tech-header">
+                        <i class="fa-solid fa-shield text-primary fa-2x"></i>
+                        <h3>Cybersecurity</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">Networking</span>
+                        <span class="tag">Linux</span>
+                        <span class="tag">Security Tools</span>
+                        <span class="tag">Cryptography</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Opportunities & GATE Guidance -->
+    <section class="opportunities section" id="opportunities">
+        <div class="container">
+            <div class="grid-2">
+                <div class="opp-left reveal">
+                    <h2>Unlock Real-World <span class="text-secondary">Opportunities</span></h2>
+                    <p class="mb-4">Theory isn't enough. Gain practical experience by engaging in various activities.
+                    </p>
+                    <div class="grid-2">
+                        <div class="opp-card">
+                            <i class="fa-solid fa-briefcase mb-2 text-primary"></i>
+                            <h4>Internships</h4>
+                        </div>
+                        <div class="opp-card">
+                            <i class="fa-solid fa-laptop-file mb-2 text-secondary"></i>
+                            <h4>Hackathons</h4>
+                        </div>
+                        <div class="opp-card">
+                            <i class="fa-solid fa-medal mb-2 text-secondary"></i>
+                            <h4>Coding Competitions</h4>
+                        </div>
+                        <div class="opp-card">
+                            <i class="fa-brands fa-github mb-2 text-primary"></i>
+                            <h4>Open Source</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="gate-card reveal-right">
+                    <div class="gate-header">
+                        <i class="fa-solid fa-graduation-cap fa-3x"></i>
+                        <h3>GATE & Higher Studies</h3>
+                    </div>
+                    <p>Interested in Masters or PSUs? Start your GATE preparation from the 2nd year of undergrad.</p>
+                    <ul class="custom-list mt-4">
+                        <li>Understand the syllabus early</li>
+                        <li>Strengthen core CS/Engineering fundamentals</li>
+                        <li>Solve previous year papers</li>
+                        <li>Take regular mock tests</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Idea Generator -->
+    <section class="project-generator section bg-light" id="projects">
+        <div class="container">
+            <div class="generator-wrapper reveal">
+                <div class="generator-content">
+                    <h2>Project Idea Generator</h2>
+                    <p>Stuck on what to build? Generate a project idea to boost your portfolio.</p>
+                    <div class="difficulty-selectors mt-4">
+                        <button class="diff-btn active" data-level="beginner">Beginner</button>
+                        <button class="diff-btn" data-level="intermediate">Intermediate</button>
+                        <button class="diff-btn" data-level="advanced">Advanced</button>
+                    </div>
+                    <div class="idea-display mt-4 hidden" id="idea-display">
+                        <h3 id="generated-idea-title">Personal Portfolio Concept</h3>
+                        <p id="generated-idea-desc">A simple HTML/CSS portfolio to showcase your resume and skills.</p>
+                        <div class="tech-stack-req mt-3" id="generated-idea-stack">
+                            <strong>Tech:</strong> HTML, CSS
+                        </div>
+                    </div>
+                    <button class="btn btn-primary btn-glow mt-4" id="generate-btn">
+                        <i class="fa-solid fa-bolt"></i> Generate Idea
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="cta section">
+        <div class="container">
+            <div class="cta-box reveal">
+                <h2>Ready to shape your future?</h2>
+                <p>Start Planning Your Career Today before the competition leaves you behind.</p>
+                <a href="#quiz" class="btn btn-primary btn-glow btn-large mt-4">Get Started Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <i class="fa-solid fa-rocket"></i> Future<span class="text-primary">Me</span>
+            </div>
+            <p>&copy; 2026 FutureMe Platform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
